@@ -15,8 +15,8 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de la 
 | Siglas | Descripción | Manual Usuario | Documentación Técnica| Base de Dato de Conocimiento |
 |--------|-------------------------------|---------------------------|----------------------|----------------------|
 | [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Windows) | Sistema Windows| ✅ |  ✅ |  ❌  |
-| [ST](https://github.com/Autofama/Wiki/wiki/Sistema-Movil) | Sistema Movil|   |     |     |
-| [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema web |  | |  |
+| [SM](https://github.com/Autofama/Wiki/wiki/Sistema-Movil) | Sistema Movil|   |     |     |
+| [SWB](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema Web |  | |  |
 | [SF](https://github.com/Autofama/Wiki/wiki/Sistema-Factura-Electronica) | Sistema Factura Electronica |  | |  |
 | [ST](https://github.com/Autofama/Wiki/wiki/Sistema-de-Tareas-Programadas) | Sistema Tareas Programadas |  | |  |
 | [SGP](https://github.com/Autofama/Wiki/wiki/Sistema-Guia-de-Precios) | Sistema Guia Precios |  | |  |
