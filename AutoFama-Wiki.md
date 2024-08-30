@@ -19,7 +19,7 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de la 
 | [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema web |  | |  |
 | [SF](https://github.com/Autofama/Wiki/wiki/Sistema-Factura-Electronica) | Sistema Factura Electronica |  | |  |
 | [ST](https://github.com/Autofama/Wiki/wiki/Sistema-de-Tareas-Programadas) | Sistema Tareas Programadas |  | |  |
-| [SGP](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Guia Precios |  | |  |
+| [SGP](https://github.com/Autofama/Wiki/wiki/Sistema-Guia-de-Precios) | Sistema Guia Precios |  | |  |
 
 
 | Equipo | Descripción| Servicios | Responsable| Pizarra |
