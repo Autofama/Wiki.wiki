@@ -15,7 +15,7 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de la 
 | Siglas | Descripción | Manual Usuario | Documentación Técnica| Base de Dato de Conocimiento |
 |--------|-------------------------------|---------------------------|----------------------|----------------------|
 | [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Windows) | Sistema Windows| ✅ |  ✅ |  ❌  |
-| [ST](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/23/Sistema-APP-Telefonica) | Sistema Movil|   |     |     |
+| [ST](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema Movil|   |     |     |
 | [SW](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema web |  | |  |
 | [SF](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Factura Electronica |  | |  |
 | [ST](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Tareas Programadas |  | |  |
