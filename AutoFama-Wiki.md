@@ -17,7 +17,7 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de la 
 | [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Windows) | Sistema Windows| ✅ |  ✅ |  ❌  |
 | [ST](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema Movil|   |     |     |
 | [SW](https://github.com/Autofama/Wiki/wiki/Sistema-Web) | Sistema web |  | |  |
-| [SF](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Factura Electronica |  | |  |
+| [SF](https://github.com/Autofama/Wiki/wiki/Sistema-Factura-Electronica) | Sistema Factura Electronica |  | |  |
 | [ST](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Tareas Programadas |  | |  |
 | [SGP](https://dev.azure.com/johnnycastrocr/Autofama/_wiki/wikis/Autofama.wiki/4/Sistema-Web) | Sistema Guia Precios |  | |  |
 
