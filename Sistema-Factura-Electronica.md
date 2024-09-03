@@ -3,5 +3,5 @@
 | Tipo | Descripción | Solución | Link|
 |--------|-------------------------------|---------------------------|----------------------|
 | Error | Esperando aprobación documento referencia mas de un día| ✅ |  LK |
-| Error | Sistema Móvil|       |     |
-| Error | Sistema Web |  |           |
+| Error | Pendiente enviar a hacienda|       |     |
+| Error | Pendiente respuesta hacienda - estado de la factura en procesando según hacienda |  |           |
