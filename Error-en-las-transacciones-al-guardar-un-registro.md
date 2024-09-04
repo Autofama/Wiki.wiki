@@ -1,0 +1,1 @@
+# Error en las transacciones al guardar un registro
