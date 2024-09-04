@@ -1,1 +1,0 @@
-# Error estado: Esperando aprobación documento referencia mas de un día
