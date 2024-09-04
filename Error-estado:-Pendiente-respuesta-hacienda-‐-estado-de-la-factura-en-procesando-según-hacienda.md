@@ -1,0 +1,1 @@
+# Error estado: Pendiente respuesta hacienda - estado de la factura en procesando según hacienda
