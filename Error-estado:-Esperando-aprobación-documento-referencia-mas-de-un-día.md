@@ -1,11 +1,9 @@
 # Error estado: Esperando aprobación documento referencia mas de un día
 
-[[_TOC_]]
-
-#Problema
+## Problema
 El estado de la factura es: <span style="color:red">*"Esperando aprobacion documento referencia mas de un dia"*</span>
 
-#Como se detecta el problema
+## Como se detecta el problema
 El sistema siempre va a intentar solucionar automáticamente este problema, pero si por alguna razón no se soluciona en 3 días el sistema no lo sigue intentando.  El problema se presenta cuando el sistema detecta que existe un documento de referencia que aún no ha sido aprobado, suele pasar cuando se intenta enviar a Hacienda un NC y la factura de dicha NC aún no ha sido aprobada, cuando esto sucede el documento queda en un estado *"Esperando aprobacion documento referencia mas de un dia"*.  Si pasan más de 3 días el sistema deja de reenviar a Hacienda y se requiere solucionarlo manualmente como se indica en la solución.
 
 
