@@ -16,18 +16,20 @@ El sistema siempre va a intentar solucionar automáticamente este problema, pero
 
 1. Ingresar al sistema Web, seleccionar del menú Facturación / Factura Electrónica:
 
-   >![image.png](/.attachments/image-942441e9-8ada-4c2a-a724-1133e090f174.png =450x)
+   ![image](https://github.com/user-attachments/assets/45311698-1384-4f6e-bb51-68d45dda0617)
 
 2. Seleccionar de la lista de facturas la que se encuentre en estado *"Pendiente respuesta hacienda - estado de la factura en procesando según hacienda"*:
 
-   >![image.png](/.attachments/image-2e50f4ac-05a5-4f71-82a3-d86bf105ea90.png =850x)
+   ![image](https://github.com/user-attachments/assets/354cd23d-c96e-4103-906a-de140ae2fde1)
 
 3. Dar clic en el botón **Consultar**.
   
 4. Seleccionar **"Obligatoria consulta a Hacienda"** para hacer la consulta directamente a Hacienda.
-   >![image.png](/.attachments/image-26609c56-d371-47c9-ba8b-29dd7962a287.png =550x)
 
-6. Dar clic en el botón Aceptar, si todo sale bien Hacienda responde que se ha aceptado la factura.
-   >![image.png](/.attachments/image-297fdb2a-4be6-49b9-8573-85c5ead02338.png =550x)
+   ![image](https://github.com/user-attachments/assets/4df8ae68-aae2-4c38-bf0e-d99705c9f54a)
 
-7. Para salir dar clic en el botón Cancelar, si le vuelve a dar aceptar va volver a consultar a Hacienda.
+5. Dar clic en el botón Aceptar, si todo sale bien Hacienda responde que se ha aceptado la factura.
+
+   ![image](https://github.com/user-attachments/assets/60ee8dea-70df-444a-84bb-8984ed442450)
+
+6. Para salir dar clic en el botón Cancelar, si le vuelve a dar aceptar va volver a consultar a Hacienda.
