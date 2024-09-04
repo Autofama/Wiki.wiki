@@ -1,0 +1,1 @@
+Configurar Guía de Precios para que se actualice automáticamente archivo de inventario (desde cero)
