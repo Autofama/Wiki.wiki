@@ -18,18 +18,18 @@ El sistema siempre va a intentar solucionar automáticamente este problema, pero
 
 1. Ingresar al sistema Web, seleccionar del menú Facturación / Factura Electrónica:
 
-   >![image.png](/.attachments/image-942441e9-8ada-4c2a-a724-1133e090f174.png =450x)
+   ![image.png](/.attachments/image-942441e9-8ada-4c2a-a724-1133e090f174.png =450x)
 
 2. Seleccionar de la lista de facturas la que se encuentre en estado  *"Esperando aprobacion documento referencia mas de un dia"*:
 
-   >![image.png](/.attachments/image-ee1921e1-4cc5-4651-bde3-23d36776f045.png =850x)
+   ![image.png](/.attachments/image-ee1921e1-4cc5-4651-bde3-23d36776f045.png =850x)
 
 3. Dar clic en el botón **Reenviar**.
   
 4. **NO** Seleccionar "Generar nuevo consecutivo", esto solo se hace cuando hay un rechazó con la indicación que el consecutivo ya existe
-   >![image.png](/.attachments/image-58d97dce-3a61-48ed-bbbb-e0e8b171566c.png =550x)
+   ![image.png](/.attachments/image-58d97dce-3a61-48ed-bbbb-e0e8b171566c.png =550x)
 
 6. Dar clic en el botón Aceptar, si todo sale bien Hacienda responde que se ha aceptado la factura
-   >![image.png](/.attachments/image-336d776f-350e-4c3a-99eb-218b9350485a.png =550x)
+   ![image.png](/.attachments/image-336d776f-350e-4c3a-99eb-218b9350485a.png =550x)
 
 7. Para salir dar clic en el botón Cancelar, si le vuelve a dar aceptar va volver a reenviar a Hacienda y le daría error porque ya fue aceptada.
