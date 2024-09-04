@@ -20,6 +20,8 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de las
 | [SF](https://github.com/Autofama/Wiki/wiki/Sistema-Factura-Electronica) | Sistema Factura Electronica |  | |  |
 | [ST](https://github.com/Autofama/Wiki/wiki/Sistema-de-Tareas-Programadas) | Sistema Tareas Programadas |  | |  |
 | [SGP](https://github.com/Autofama/Wiki/wiki/Sistema-Guia-de-Precios) | Sistema Guia Precios |  | |  |
+| [SQL](https://github.com/Autofama/Wiki/wiki/SQL) | SQL Server |  | |  |
+
 
 ## Equipo de trabajo
 | Equipo | Descripción| Servicios | Responsable| Pizarra |
