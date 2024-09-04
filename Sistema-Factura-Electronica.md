@@ -1,7 +1,7 @@
 # Factura Electronica
 
 
-## Productos
+## Base de datos de conocimiento
 | Tipo | Descripción | Solución | Link|
 |--------|-------------------------------|---------------------------|----------------------|
 | Error | Esperando aprobación documento referencia mas de un día| ✅ | [LK](https://github.com/Autofama/Wiki/wiki/Error-estado:-Esperando-aprobaci%C3%B3n-documento-referencia-mas-de-un-d%C3%ADa) |
