@@ -1,6 +1,6 @@
 # Sistema Windows
 
-## Productos
+## Base de datos de conocimiento
 | Tipo | Descripción | Solución | Link|
 |--------|-------------------------------|---------------------------|----------------------|
 | Instalar | Instalar sistema windows| ✅ | [LK](https://github.com/Autofama/Wiki/wiki/Instalar-sistema-windows) |
