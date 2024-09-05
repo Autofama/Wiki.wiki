@@ -1,6 +1,6 @@
 # Tareas Programadas
 
-## Productos
+## Base de datos de conocimiento
 | Tipo | Descripción | Solución | Link|
 |--------|-------------------------------|---------------------------|----------------------|
 | Guia | Guía Tareas programadas| ✅ | [LK](https://github.com/Autofama/Wiki/wiki/Gu%C3%ADa-Tareas-programadas) |
