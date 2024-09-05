@@ -1,6 +1,6 @@
 # Guia de Precios
 
-## Productos
+## Base de datos de conocimiento
 | Tipo | Descripción | Solución | Link|
 |--------|-------------------------------|---------------------------|----------------------|
 | Instalar | Instalar Guía de Precios| ✅ | [LK](https://github.com/Autofama/Wiki/wiki/Instalar-Gu%C3%ADa-de-Precios) |
