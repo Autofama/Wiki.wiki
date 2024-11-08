@@ -3,7 +3,7 @@
 ## Plataforma de wikis
 > Departamento de TI 
 >> Johnny Castro
->> Roger Pereira
+>> Victor Ulate
 
 
  
@@ -26,7 +26,7 @@ Esta plataforma contiene información sobre los servicios y el desarrollo de las
 ## Equipo de trabajo
 | Equipo | Descripción| Servicios | Responsable| Pizarra |
 |--------|-------------------------|----------------------|-------------------|-------------------|
-|Sistemas| Desarrolladores| Programacion y soporte de los sistemas |> Johnny Castro >Roger Pereira   |📋|
-|Sporte Tecnico|Encargados de brindar apoyo |Encargados de las redes, soporte y matenimeinto de equipos| >Virtor Ulate >Roger Pereira |📋|
+|Sistemas| Desarrolladores| Programacion y soporte de los sistemas |> Johnny Castro  |📋|
+|Sporte Tecnico|Encargados de brindar apoyo |Encargados de las redes, soporte y matenimeinto de equipos| >Virtor Ulate |📋|
 |        |            |            |           |          |
 
