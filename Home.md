@@ -2,8 +2,7 @@
 
 ## Plataforma de wikis
 > Departamento de TI 
->> Johnny Castro
->> Victor Ulate
+>> Johnny Castro | Victor Ulate
 
 
  
