@@ -1,14 +1,15 @@
 # Acerca de el proyecto
 
 ## Plataforma de wikis
-> Departamento de TI 
->> Johnny Castro | Victor Ulate
+> Autofama
+>> Departamento de TI 
+>>> Johnny Castro | Victor Ulate
 
 
  
 ## Introducción
 ---
-Esta plataforma contiene información sobre los servicios y el desarrollo de las diferentes aplicaciones de FamaAutoPartes. También funciona como una guía documentada para las personas nuevas o para aquellas que necesiten solucionar algún tipo de error.
+Esta plataforma contiene información sobre los servicios y el desarrollo de las diferentes aplicaciones de Fama AutoPartes. También funciona como una guía documentada para las personas nuevas o para aquellas que necesiten solucionar algún tipo de error.
 
 ## Productos
 | Siglas | Descripción | Manual Usuario | Documentación Técnica| Base de Dato de Conocimiento |
