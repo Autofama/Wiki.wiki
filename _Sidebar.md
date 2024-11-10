@@ -1,4 +1,4 @@
-[Inicio](https://github.com/Autofama/Wiki/wiki/Inicio) 
+[Inicio](https://github.com/Autofama/Wiki/wiki) 
 
 
 [Sistema Web](https://github.com/Autofama/Wiki/wiki/Sistema-Windows)
