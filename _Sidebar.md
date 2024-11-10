@@ -1,7 +1,7 @@
 [Inicio](https://github.com/Autofama/Wiki/wiki) 
 
 
-[Sistema Web](https://github.com/Autofama/Wiki/wiki/Sistema-Windows)
+[Sistema Windows](https://github.com/Autofama/Wiki/wiki/Sistema-Windows)
 
 [Sistema Web](https://github.com/Autofama/Wiki/wiki/Sistema-Web)
 
